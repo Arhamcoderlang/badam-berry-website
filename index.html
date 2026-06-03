@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Badam & Berry - Nature's Goodness in Every Jar. Premium natural peanut butter and jelly products for families.">
+    <meta name="keywords" content="peanut butter, jelly, natural food, spreads, Bangladesh">
+    <meta name="author" content="Badam & Berry">
+    <title>Badam & Berry - Premium Natural Spreads</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="assets/logo/badam-berry-logo.png" alt="Badam & Berry Logo" class="logo-img">
+                <span class="brand-name">Badam & Berry</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="navbar-right">
+                <a href="cart.html" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="9" cy="21" r="1"/>
+                        <circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1 class="hero-title">Nature's Goodness in Every Jar</h1>
+            <p class="hero-subtitle">Freshly crafted spreads made with natural ingredients for families who care about quality, taste, and trust.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="window.location.href='shop.html'">Shop Now</button>
+                <button class="btn btn-secondary" onclick="window.location.href='about.html'">Learn More</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/images/family-breakfast.jpg" alt="Happy family enjoying breakfast with Badam & Berry products">
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE BADAM & BERRY -->
+    <section class="why-choose-us">
+        <h2>Why Choose Badam & Berry?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <path d="M24 2L28.47 15.53H42.54L31.54 23.47L36 37L24 29.06L12 37L16.47 23.47L5.46 15.53H19.53L24 2Z" fill="#2D6A4F" stroke="#2D6A4F" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h3>100% Natural Ingredients</h3>
+                <p>No artificial additives, preservatives, or fillers. Pure natural goodness.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <path d="M8 18C8 12.48 12.48 8 18 8C20.93 8 23.51 9.29 25.31 11.29M8 18C8 23.52 12.48 28 18 28C20.93 28 23.51 26.71 25.31 24.71M8 18H28" stroke="#E63946" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M32 18C32 12.48 36.48 8 42 8C44.93 8 47.51 9.29 49.31 11.29" stroke="#8B5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>No Preservatives</h3>
+                <p>Fresh from our kitchen to your table, without chemical preservatives.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <path d="M12 14C12 10.69 14.69 8 18 8C19.66 8 21.2 8.67 22.24 9.73C23.28 10.79 24 12.33 24 14" stroke="#6B4C9A" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M24 14C24 12.33 24.72 10.79 25.76 9.73C26.8 8.67 28.34 8 30 8C33.31 8 36 10.69 36 14" stroke="#D4A574" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M12 28C12 24.69 14.69 22 18 22C19.66 22 21.2 22.67 22.24 23.73C23.28 24.79 24 26.33 24 28" stroke="#2D6A4F" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M24 28C24 26.33 24.72 24.79 25.76 23.73C26.8 22.67 28.34 22 30 22C33.31 22 36 24.69 36 28" stroke="#8B5A3C" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Homemade Quality</h3>
+                <p>Crafted with care using traditional methods for authentic homemade taste.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="20" stroke="#E63946" stroke-width="2" fill="none"/>
+                        <path d="M18 24L22 28L30 16" stroke="#E63946" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Freshly Made</h3>
+                <p>Produced in small batches to ensure maximum freshness and quality.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <path d="M8 18L24 6L40 18V40C40 41.1 39.1 42 38 42H10C8.9 42 8 41.1 8 40V18Z" stroke="#8B5A3C" stroke-width="2" fill="none" stroke-linejoin="round"/>
+                        <path d="M18 42V28H30V42" stroke="#8B5A3C" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Premium Ingredients</h3>
+                <p>We source only the finest quality nuts and fruits for superior taste.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <rect x="8" y="14" width="32" height="26" rx="2" stroke="#6B4C9A" stroke-width="2" fill="none"/>
+                        <path d="M12 20H36" stroke="#6B4C9A" stroke-width="2"/>
+                        <circle cx="20" cy="27" r="2" fill="#6B4C9A"/>
+                        <circle cx="28" cy="27" r="2" fill="#6B4C9A"/>
+                        <circle cx="20" cy="34" r="2" fill="#6B4C9A"/>
+                        <circle cx="28" cy="34" r="2" fill="#6B4C9A"/>
+                    </svg>
+                </div>
+                <h3>Secure Payments</h3>
+                <p>Safe and secure payment options including bKash, cards, and cash on delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured-products">
+        <h2>Featured Products</h2>
+        <div class="products-grid" id="featured-products">
+            <!-- Products will be dynamically loaded here -->
+        </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="our-story">
+        <div class="story-content">
+            <h2>Our Story</h2>
+            <p>Badam & Berry was born from a simple vision: to bring natural, homemade goodness to breakfast tables around the world. Founded by two brothers who grew up enjoying their grandmother's homemade spreads, we decided to share this tradition with families everywhere.</p>
+            <p>The name "Badam & Berry" reflects our roots in Bangladesh while representing our global ambition. "Badam" - the Bengali word for peanut - connects us to our heritage, while "Berry" speaks to our commitment to premium fruit products.</p>
+            <p>Every jar we create carries our promise: natural ingredients, honest quality, and the warmth of homemade care that families deserve.</p>
+            <button class="btn btn-primary" onclick="window.location.href='about.html'">Read Our Full Story</button>
+        </div>
+        <div class="story-image">
+            <img src="assets/images/founders.jpg" alt="Badam & Berry Founders">
+        </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="customer-reviews">
+        <h2>What Our Customers Say</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"My family absolutely loves these spreads! The taste is so pure and natural. No weird aftertaste like other brands. Highly recommended!"</p>
+                <p class="review-author">- Fatima Khan</p>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Finally, a peanut butter that I feel good about giving my kids. The ingredients are simple and the quality is exceptional."</p>
+                <p class="review-author">- Rajib Ahmed</p>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"The strawberry jelly is incredible! Fresh, naturally sweet, and no artificial flavors. Worth every penny!"</p>
+                <p class="review-author">- Nadia Hassan</p>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Supporting a local brand that actually delivers on quality. Badam & Berry has become our family's breakfast staple."</p>
+                <p class="review-author">- Ahmed Rahman</p>
+            </div>
+        </div>
+        <div class="reviews-cta">
+            <button class="btn btn-secondary" onclick="window.location.href='reviews.html'">Read More Reviews</button>
+        </div>
+    </section>
+
+    <!-- FAQ PREVIEW -->
+    <section class="faq-preview">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-items">
+            <div class="faq-item">
+                <h3>Are your products organic?</h3>
+                <p>We use 100% natural ingredients without artificial additives. While not officially certified organic, we maintain the highest natural quality standards.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How long do spreads last after opening?</h3>
+                <p>Our spreads maintain freshness for 2-3 weeks after opening when stored in a cool, dry place. The absence of preservatives means we recommend refrigeration after opening.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What payment methods do you accept?</h3>
+                <p>We accept bKash, debit cards, credit cards, and cash on delivery for your convenience.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do you ship internationally?</h3>
+                <p>Currently, we deliver within Bangladesh. International shipping is coming soon as part of our expansion plans!</p>
+            </div>
+        </div>
+        <div class="faq-cta">
+            <button class="btn btn-secondary" onclick="window.location.href='faq.html'">View All FAQs</button>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="newsletter-signup">
+        <h2>Stay Updated with Badam & Berry</h2>
+        <p>Subscribe to our newsletter for new product launches, special offers, and healthy recipe ideas.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletterSignup(event)">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="assets/logo/badam-berry-logo.png" alt="Badam & Berry Logo" class="footer-logo-img">
+                    <h3>Badam & Berry</h3>
+                </div>
+                <p class="footer-tagline">Nature's Goodness in Every Jar</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><strong>Email:</strong> <a href="mailto:badam_berry@yahoo.com">badam_berry@yahoo.com</a></p>
+                <p><strong>Follow Us:</strong></p>
+                <a href="https://www.facebook.com/profile.php?id=61590176446658" target="_blank" class="social-link">Facebook</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Badam & Berry. All rights reserved. | Proudly made in Bangladesh 🇧🇩</p>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

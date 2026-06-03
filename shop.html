@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Badam & Berry</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="assets/logo/badam-berry-logo.png" alt="Logo" class="logo-img">
+                <span class="brand-name">Badam & Berry</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link active">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="navbar-right">
+                <a href="cart.html" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header" style="background: linear-gradient(135deg, var(--primary-brown) 0%, var(--secondary-purple) 100%); color: white; padding: 3rem 2rem; text-align: center;">
+        <h1>Our Products</h1>
+        <p>Premium natural spreads crafted with love</p>
+    </section>
+
+    <section style="padding: 2rem;">
+        <div class="container">
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+                <button onclick="displayAllProducts('all')" style="padding: 10px 24px; border: 2px solid var(--primary-brown); background: var(--primary-brown); color: white; border-radius: 20px; cursor: pointer;">All</button>
+                <button onclick="displayAllProducts('available')" style="padding: 10px 24px; border: 2px solid var(--primary-brown); background: white; color: var(--primary-brown); border-radius: 20px; cursor: pointer;">Available</button>
+                <button onclick="displayAllProducts('coming-soon')" style="padding: 10px 24px; border: 2px solid var(--primary-brown); background: white; color: var(--primary-brown); border-radius: 20px; cursor: pointer;">Coming Soon</button>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 2rem;">
+        <div class="container">
+            <div class="products-grid" id="all-products"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Badam & Berry. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>displayAllProducts('all');</script>
+</body>
+</html>
